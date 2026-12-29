@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Daily Inspiration ✨</h1>
+        <p class="subtitle">A little motivation for your day.</p>
+
+        <div class="quote-card">
+            <label class="filter-label" for="categoryFilter">Choose a mood</label>
+            <select id="categoryFilter">
+                <option value="all">Any mood</option>
+                <option value="courage">Courage</option>
+                <option value="growth">Growth</option>
+                <option value="focus">Focus</option>
+                <option value="resilience">Resilience</option>
+            </select>
+
+            <div class="quote-mark">“</div>
+
+            <p id="quote" aria-live="polite">
+                Click the button to discover your inspiration.
+            </p>
+
+            <h3 id="author">— Unknown</h3>
+            <p id="quoteCategory" class="quote-category"></p>
+
+            <div class="buttons">
+                <button id="newQuoteBtn">New Quote</button>
+                <button id="copyBtn">Copy</button>
+                <button id="favoriteBtn">♡ Favourite</button>
+            </div>
+        </div>
+
+        <div class="favorites-section">
+            <h2>My Favourite Quotes ♥</h2>
+            <ul id="favoriteList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
